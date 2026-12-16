@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("../assets/img/music-back.avif") center / cover no-repeat;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 30px;
+  background: lightgray;
+  margin: 0;
+}
+
+.site-header a {
+  color: black;
+  text-decoration: none;
+  font-size:xx-large;
+  font-weight: 600;
+
+}
+
+.fromscratch-nav{
+    display: flex;
+    gap: 30px;
+}
+
+.guitar_pic {
+  display: block;
+  width: 60%;
+  max-width: 400px;
+  height: auto;
+  margin: 24px auto;
+}
+
+.header{
+    text-align: center;
+}
+
+.guitar-section {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: min(90%, 900px);
+  margin: 0 auto;
+}
+
+.guitar-section p {
+  flex: 1;
+}
+
+.guitar-section .guitar_pic {
+  margin: 24px;
+}
+
+.guitar-text{
+    background: whitesmoke;
+    padding: 16px;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.aesthetic-section {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: min(90%, 900px);
+  margin: 0 auto;
+}
+
+.aesthetic-pic {
+  display: block;
+  width: 40%;
+  max-width: 400px;
+  height: auto;
+  margin: 24px;
+}
+
+.aesthetic-text {
+  flex: 1;
+  background: whitesmoke;
+  padding: 16px;
+  font-size: large;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.favorites-link {
+  text-align: center;
+}
+
+.favorites-link a,
+.favorites-link a:visited {
+  color: black;
+}
+
+.tableauPlaceholder{
+    width: 900px;
+    max-width: 100%;
+    margin: 24px auto;
+}
+
+.tableau-heading {
+  text-align: center;
+}
